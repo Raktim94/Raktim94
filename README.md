@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Raktim Ranjit - Full-Stack Developer and DevOps Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=220&section=header&text=Raktim%20Ranjit&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Founder%20%40%20Nodedr%20%C2%B7%20Software%20Engineer%20%C2%B7%20System%20Architect&descSize=20&descAlignY=60&animation=fadeIn" />
+<img width="100%" alt="Raktim Ranjit - Full-Stack Developer and DevOps Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:06b6d4&height=220&section=header&text=Raktim%20Ranjit&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Co-Founder%20%40%20Nodedr%20%C2%B7%20Software%20Engineer%20%C2%B7%20System%20Architect&descSize=20&descAlignY=60&animation=fadeIn" />
 
 <a href="https://github.com/Raktim94">
   <img alt="Typing animation: self-hosted software, POS, billing, CRM, DevOps" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+self-hosted+software+people+actually+own;Restaurant+POS+%C2%B7+Retail+POS+%C2%B7+Billing+%C2%B7+CRM;TypeScript+%C2%B7+Go+%C2%B7+Docker+%C2%B7+CI%2FCD;Shipping+scalable+web+solutions+%26+automated+pipelines" />
@@ -18,13 +18,15 @@
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Raktim94&label=Profile+views&color=2563eb&style=flat-square" />
 <img alt="Followers" src="https://img.shields.io/github/followers/Raktim94?style=flat-square&color=06b6d4" />
 
+<img width="100%" alt="Snow falling on a search bar while a snowball rolls across it" src="assets/snow.svg" />
+
 </div>
 
 ---
 
 ## 👋 About me
 
-I'm **Raktim Ranjit**, a software engineer, web developer, system architect and founder of **[NODEDR INFOTECH PRIVATE LIMITED](https://www.nodedr.com/)**.
+I'm **Raktim Ranjit**, a software engineer, web developer, system architect and co-founder of **[NODEDR INFOTECH PRIVATE LIMITED](https://www.nodedr.com/)**.
 I build websites, e-commerce applications and **self-hosted business software** across data, security and infrastructure: restaurant and retail POS, billing and accounting, pharmacy management, workforce CRM and form backends.
 I write about the decisions behind that work at **[raktimranjit.com](https://www.raktimranjit.com/blog)**, I'm the author of the *Proof of Absence* novels, and I practise photography.
 
